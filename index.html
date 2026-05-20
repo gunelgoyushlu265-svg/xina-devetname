@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günel's Henna Party</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&display=swap');
+
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #2e0000; }
+
+        /* 4K Real Məxmər Fon */
+        #container {
+            width: 100vw; height: 100vh;
+            background: linear-gradient(135deg, #4a0007 0%, #1a0002 100%);
+            display: flex; justify-content: center; align-items: center;
+            position: relative;
+        }
+
+        /* Dantel Efekti */
+        .lace-border {
+            position: absolute; top: 20px; left: 20px; right: 20px; bottom: 20px;
+            border: 5px double #d4af37;
+            pointer-events: none;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            color: #d4af37;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            max-width: 600px;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin: 0; }
+        p { font-size: 1.4rem; color: #fff; margin-top: 20px; }
+
+        .play-btn {
+            background: #d4af37; color: #4a0007; padding: 20px 50px;
+            border-radius: 50px; font-size: 1.2rem; cursor: pointer;
+            border: none; transition: 0.3s;
+        }
+        .play-btn:hover { background: #fff; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+<div id="container">
+    <div class="lace-border"></div>
+    <div class="card">
+        <h1>Günel's Henna Party</h1>
+        <p>Bəyaz Saray | 18:00</p>
+        <button class="play-btn" onclick="start()">Dəvətnaməni Aç 🎵</button>
+    </div>
+</div>
+
+<audio id="music" src="https://www.music-server.az/uzundere.mp3"></audio>
+
+<script>
+    function start() {
+        const audio = document.getElementById('music');
+        audio.play();
+        alert("Dəvətnamə açılır, xoş dinləmələr!");
+    }
+</script>
+</body>
+</html>
